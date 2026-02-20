@@ -1,0 +1,14 @@
+C:\Users\PC\RiderProjects\FolderManagerTCP\FolderManager.Client\bin\Debug\net8.0\FolderManager.Client.exe
+C:\Users\PC\RiderProjects\FolderManagerTCP\FolderManager.Client\bin\Debug\net8.0\FolderManager.Client.deps.json
+C:\Users\PC\RiderProjects\FolderManagerTCP\FolderManager.Client\bin\Debug\net8.0\FolderManager.Client.runtimeconfig.json
+C:\Users\PC\RiderProjects\FolderManagerTCP\FolderManager.Client\bin\Debug\net8.0\FolderManager.Client.dll
+C:\Users\PC\RiderProjects\FolderManagerTCP\FolderManager.Client\bin\Debug\net8.0\FolderManager.Client.pdb
+C:\Users\PC\RiderProjects\FolderManagerTCP\FolderManager.Client\obj\Debug\net8.0\FolderManager.Client.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\PC\RiderProjects\FolderManagerTCP\FolderManager.Client\obj\Debug\net8.0\FolderManager.Client.AssemblyInfoInputs.cache
+C:\Users\PC\RiderProjects\FolderManagerTCP\FolderManager.Client\obj\Debug\net8.0\FolderManager.Client.AssemblyInfo.cs
+C:\Users\PC\RiderProjects\FolderManagerTCP\FolderManager.Client\obj\Debug\net8.0\FolderManager.Client.csproj.CoreCompileInputs.cache
+C:\Users\PC\RiderProjects\FolderManagerTCP\FolderManager.Client\obj\Debug\net8.0\FolderManager.Client.dll
+C:\Users\PC\RiderProjects\FolderManagerTCP\FolderManager.Client\obj\Debug\net8.0\refint\FolderManager.Client.dll
+C:\Users\PC\RiderProjects\FolderManagerTCP\FolderManager.Client\obj\Debug\net8.0\FolderManager.Client.pdb
+C:\Users\PC\RiderProjects\FolderManagerTCP\FolderManager.Client\obj\Debug\net8.0\FolderManager.Client.genruntimeconfig.cache
+C:\Users\PC\RiderProjects\FolderManagerTCP\FolderManager.Client\obj\Debug\net8.0\ref\FolderManager.Client.dll
